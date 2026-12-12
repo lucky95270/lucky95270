@@ -21,7 +21,7 @@
 
 <br><br>
 
-[仓库](#我的仓库) · [博客](#最近写作) · [活跃度](#活跃度) · [数据](#实时数据)
+[仓库](#我的仓库) · [博客](#我的博客) · [活跃度](#活跃度) · [数据](#实时数据)
 
 <br>
 
@@ -54,15 +54,19 @@
 - [**k8s-multipass-ansible**](https://github.com/lucky95270/k8s-multipass-ansible)
 <!-- repos:end -->
 
-## 最近写作
+## 我的博客
 
-<sub>《微光集》写 AI 智能体、一句话接口与安全自动化 —— 阅读全部文章：[lucky95270.github.io](https://lucky95270.github.io) · [RSS 订阅](https://lucky95270.github.io/feed.xml)</sub>
+**<a href="https://lucky95270.github.io">lucky95270.github.io</a>** · [RSS 订阅](https://lucky95270.github.io/feed.xml)
 
-<!-- posts:start -->
-- [一句话接口：把意图变成动作](https://lucky95270.github.io/2026/12/12/one-sentence-interface/) · 2026-12-12
-- [让 AI 学会操作真实设备](https://lucky95270.github.io/2026/12/12/agents-on-real-devices/) · 2026-12-12
-- [安全边界：AI 帮你点外卖，但不替你付款](https://lucky95270.github.io/2026/12/12/safety-boundaries/) · 2026-12-12
-<!-- posts:end -->
+<sub>主题名从博客自动抓取，按作品类型分组、一行一个，可按类型与日期排序。</sub>
+
+<!-- blog:start -->
+| 博客地址 | 作品类型 | 主题 | 日期 |
+|---|---|---|---|
+| [lucky95270.github.io](https://lucky95270.github.io) | AI 智能体 · 交互设计 | [一句话接口：把意图变成动作](https://lucky95270.github.io/2026/12/12/one-sentence-interface/) | 2026-12-12 |
+| [lucky95270.github.io](https://lucky95270.github.io) | AI 智能体 · 智能体实践 | [让 AI 学会操作真实设备](https://lucky95270.github.io/2026/12/12/agents-on-real-devices/) | 2026-12-12 |
+| [lucky95270.github.io](https://lucky95270.github.io) | 安全边界 · AI 智能体 | [安全边界：AI 帮你点外卖，但不替你付款](https://lucky95270.github.io/2026/12/12/safety-boundaries/) | 2026-12-12 |
+<!-- blog:end -->
 
 <p align="center">[🌐 阅读全部文章 →](https://lucky95270.github.io)</p>
 

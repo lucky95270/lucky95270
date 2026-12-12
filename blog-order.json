@@ -1,0 +1,10 @@
+{
+  "typeOrder": ["ai", "safety", "design", "agents"],
+  "typeLabels": {
+    "ai": "AI 智能体",
+    "safety": "安全边界",
+    "design": "交互设计",
+    "agents": "智能体实践"
+  },
+  "pinned": ["一句话接口：把意图变成动作"]
+}

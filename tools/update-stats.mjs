@@ -13,8 +13,8 @@ const REPOS_START = '<!-- repos:start -->'
 const REPOS_END = '<!-- repos:end -->'
 const CONTRIB_START = '<!-- contrib:start -->'
 const CONTRIB_END = '<!-- contrib:end -->'
-const POSTS_START = '<!-- posts:start -->'
-const POSTS_END = '<!-- posts:end -->'
+const BLOG_START = '<!-- blog:start -->'
+const BLOG_END = '<!-- blog:end -->'
 const BLOG_FEED = 'https://lucky95270.github.io/feed.xml'
 const API = 'https://api.github.com'
 const GRAPHQL = 'https://api.github.com/graphql'
@@ -71,15 +71,17 @@ async function latestPosts () {
     const res = await fetch(BLOG_FEED, { headers: { 'User-Agent': 'profile-stats' } })
     if (!res.ok) return []
     const xml = await res.text()
-    return [...xml.matchAll(/<entry>([\s\S]*?)<\/entry>/g)].slice(0, 3).map(([, block]) => {
+    return [...xml.matchAll(/<entry>([\s\S]*?)<\/entry>/g)].slice(0, 20).map(([, block]) => {
       const title = (block.match(/<title[^>]*>([\s\S]*?)<\/title>/) || [])[1]
       const link = (block.match(/<link[^>]*href="([^"]+)"/) || [])[1]
       const updated = (block.match(/<updated>([^<]+)<\/updated>/) || [])[1]
+      const cats = [...block.matchAll(/<category term="([^"]+)"/g)].map((m) => m[1])
       if (!title || !link) return null
       return {
         title: title.replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').trim(),
         link,
         date: date(updated),
+        cats: cats.length ? cats : ['未分类'],
       }
     }).filter(Boolean)
   } catch {
@@ -119,20 +121,47 @@ ${lines.join('\n')}
 ${CONTRIB_END}`
 }
 
-function postsBlock (posts) {
-  if (!posts.length) return `${POSTS_START}\n暂无文章\n${POSTS_END}`
-  return `${POSTS_START}
-${posts.map((p) => `- [${p.title}](${p.link}) · ${p.date}`).join('\n')}
-${POSTS_END}`
+function blogBlock (posts) {
+  const BLOG_URL = 'https://lucky95270.github.io'
+  if (!posts.length) return `${BLOG_START}\n\n暂无文章\n\n${BLOG_END}`
+  let order = { typeOrder: [], pinned: [], typeLabels: {} }
+  try {
+    order = { ...order, ...JSON.parse(fs.readFileSync(path.join(process.cwd(), 'blog-order.json'), 'utf8')) }
+  } catch {}
+  const typeIndex = (p) => {
+    const i = (order.typeOrder || []).indexOf(p.cats[0])
+    return i < 0 ? 999 : i
+  }
+  const pinIndex = (p) => {
+    const i = (order.pinned || []).indexOf(p.title)
+    return i < 0 ? 999 : i
+  }
+  const sorted = [...posts].sort((a, b) => {
+    const pa = pinIndex(a) - pinIndex(b)
+    if (pa !== 0) return pa
+    const ta = typeIndex(a) - typeIndex(b)
+    if (ta !== 0) return ta
+    return String(b.date).localeCompare(String(a.date))
+  })
+  const rows = sorted.map((p) => {
+    const addr = `[lucky95270.github.io](${BLOG_URL})`
+    const cats = p.cats.map((c) => order.typeLabels?.[c] || `\`${c}\``).join(' · ')
+    return `| ${addr} | ${cats} | [${p.title}](${p.link}) | ${p.date} |`
+  })
+  return `${BLOG_START}
+| 博客地址 | 作品类型 | 主题 | 日期 |
+|---|---|---|---|
+${rows.join('\n')}
+${BLOG_END}`
 }
 
 async function main () {
   const posts = await latestPosts()
   let readme = fs.readFileSync(README, 'utf8')
-  if (!readme.includes(POSTS_START) || !readme.includes(POSTS_END)) throw new Error('README 缺少 posts 标记')
-  readme = readme.replace(new RegExp(`${POSTS_START}[\\s\\S]*?${POSTS_END}`), postsBlock(posts))
+  if (!readme.includes(BLOG_START) || !readme.includes(BLOG_END)) throw new Error('README 缺少 blog 标记')
+  readme = readme.replace(new RegExp(`${BLOG_START}[\\s\\S]*?${BLOG_END}`), blogBlock(posts))
   fs.writeFileSync(README, readme)
-  console.log(`posts updated: ${posts.length}`)
+  console.log(`blog updated: ${posts.length} posts`)
 }
 main().catch((err) => {
   console.error(err)
