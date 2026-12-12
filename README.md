@@ -95,7 +95,7 @@
 <details>
 <summary>⚙️ 这个主页是如何自动更新的？</summary>
 
-- **实时徽章与卡片**：由 shields / github-readme-stats / streak / activity-graph / trophy 等服务在每次加载时即时渲染，数字就是最新值。
+- **实时徽章与卡片**：由 shields、github-readme-stats、streak-stats、profile-summary-cards 等服务在每次加载时即时渲染，数字就是最新值。
 - **最近写作**：GitHub Actions 定时抓取博客 RSS 自动写入。
 - **汇总数据**：GitHub Actions 定时调用 GitHub API，刷新项目数、Stars、Forks、下载量与最活跃仓库。
 - **贡献蛇**：每天自动生成明暗两套动画。
