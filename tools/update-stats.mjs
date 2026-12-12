@@ -1,5 +1,6 @@
 #!/usr/bin/env node
-// 刷新个人主页：数据面板 SVG、贡献曲线 SVG、Top5 仓库表、最近文章。
+// 刷新个人主页：我的仓库（本人原创）、参与开发的仓库、最近写作。
+// 数据本身尽量用实时徽章；这里只更新仓库清单与文章列表。
 // 由 .github/workflows/profile.yml 定时运行，也可本地手动运行：
 //   GITHUB_TOKEN=xxx node tools/update-stats.mjs
 import fs from 'node:fs'
@@ -7,18 +8,14 @@ import path from 'node:path'
 
 const USER = 'lucky95270'
 const TOKEN = process.env.GITHUB_TOKEN || process.env.GH_TOKEN || ''
-const ROOT = process.cwd()
-const README = path.join(ROOT, 'README.md')
-const ASSETS = path.join(ROOT, 'assets')
-const START = '<!-- stats:start -->'
-const END = '<!-- stats:end -->'
-const TOP5_START = '<!-- top5:start -->'
-const TOP5_END = '<!-- top5:end -->'
+const README = path.join(process.cwd(), 'README.md')
+const REPOS_START = '<!-- repos:start -->'
+const REPOS_END = '<!-- repos:end -->'
+const CONTRIB_START = '<!-- contrib:start -->'
+const CONTRIB_END = '<!-- contrib:end -->'
 const POSTS_START = '<!-- posts:start -->'
 const POSTS_END = '<!-- posts:end -->'
 const BLOG_FEED = 'https://lucky95270.github.io/feed.xml'
-const UPDATED_START = '<!-- updated:start -->'
-const UPDATED_END = '<!-- updated:end -->'
 const API = 'https://api.github.com'
 const GRAPHQL = 'https://api.github.com/graphql'
 
@@ -29,7 +26,6 @@ const headers = {
 }
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
-const fmt = (n) => Number(n || 0).toLocaleString('en-US')
 const date = (s) => String(s || '').slice(0, 10)
 
 async function api (p, retries = 2) {
@@ -55,43 +51,19 @@ async function allRepos () {
   return repos
 }
 
-async function releaseDownloads (repos) {
-  const candidates = [...repos].sort((a, b) => b.stargazers_count - a.stargazers_count).slice(0, 60)
-  let total = 0
-  for (const r of candidates) {
-    try {
-      const releases = await api(`/repos/${r.full_name}/releases?per_page=100`)
-      for (const rel of releases) for (const a of rel.assets || []) total += a.download_count || 0
-    } catch {}
-  }
-  return total
-}
-
-async function blogViews () {
-  try {
-    const res = await fetch('https://abacus.jasoncameron.dev/get/lucky95270/blog')
-    if (!res.ok) return 0
-    const data = await res.json()
-    return Number(data.value) || 0
-  } catch {
-    return 0
-  }
-}
-
-async function contributions () {
-  if (!TOKEN) return { weeks: [], total: 0 }
+async function contributionRepos () {
+  if (!TOKEN) return []
   const res = await fetch(GRAPHQL, {
     method: 'POST',
     headers: { ...headers, 'Content-Type': 'application/json' },
     body: JSON.stringify({
-      query: `query($login:String!){user(login:$login){contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}}}}`,
+      query: `query($login:String!){user(login:$login){contributionsCollection{commitContributionsByRepository(maxRepositories:12){repository{nameWithOwner url isFork}}}}}`,
       variables: { login: USER },
     }),
   })
-  if (!res.ok) throw new Error(`graphql ${res.status}`)
+  if (!res.ok) return []
   const data = await res.json()
-  const cal = data.data?.user?.contributionsCollection?.contributionCalendar
-  return { weeks: cal?.weeks || [], total: cal?.totalContributions || 0 }
+  return (data.data?.user?.contributionsCollection?.commitContributionsByRepository || []).map((x) => x.repository)
 }
 
 async function latestPosts () {
@@ -99,40 +71,52 @@ async function latestPosts () {
     const res = await fetch(BLOG_FEED, { headers: { 'User-Agent': 'profile-stats' } })
     if (!res.ok) return []
     const xml = await res.text()
-    const entries = [...xml.matchAll(/<entry>([\s\S]*?)<\/entry>/g)].slice(0, 3)
-    return entries
-      .map(([, block]) => {
-        const title = (block.match(/<title[^>]*>([\s\S]*?)<\/title>/) || [])[1]
-        const link = (block.match(/<link[^>]*href="([^"]+)"/) || [])[1]
-        const updated = (block.match(/<updated>([^<]+)<\/updated>/) || [])[1]
-        if (!title || !link) return null
-        return { title: title.replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').trim(), link, date: date(updated) }
-      })
-      .filter(Boolean)
+    return [...xml.matchAll(/<entry>([\s\S]*?)<\/entry>/g)].slice(0, 3).map(([, block]) => {
+      const title = (block.match(/<title[^>]*>([\s\S]*?)<\/title>/) || [])[1]
+      const link = (block.match(/<link[^>]*href="([^"]+)"/) || [])[1]
+      const updated = (block.match(/<updated>([^<]+)<\/updated>/) || [])[1]
+      if (!title || !link) return null
+      return {
+        title: title.replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').trim(),
+        link,
+        date: date(updated),
+      }
+    }).filter(Boolean)
   } catch {
     return []
   }
 }
 
-function statsBlock ({ repos, stars, forks, downloads, views, posts }) {
-  return `${START}
-<div align="center">
-
-🧩 **${fmt(repos)}** 仓库 &nbsp;·&nbsp; ⭐ **${fmt(stars)}** Stars &nbsp;·&nbsp; 🍴 **${fmt(forks)}** Forks &nbsp;·&nbsp; ⬇️ **${fmt(downloads)}** 下载 &nbsp;·&nbsp; 👀 **${fmt(views)}** 博客访问 &nbsp;·&nbsp; 📝 **${fmt(posts)}** 文章
-
-</div>
-${END}`
+const badge = (repo, kind) => {
+  const full = repo.full_name
+  const map = {
+    stars: `https://img.shields.io/github/stars/${full}?style=flat-square&color=8A2BE2&label=%E2%AD%90`,
+    forks: `https://img.shields.io/github/forks/${full}?style=flat-square&color=2EC4B6&label=%F0%9F%8D%B4`,
+    commit: `https://img.shields.io/github/last-commit/${full}?style=flat-square&color=E83E8C&label=%E6%9B%B4%E6%96%B0`,
+  }
+  return map[kind]
 }
 
-function top5Block (top) {
-  const rows = top
-    .map((r) => `| [${r.name}](${r.html_url}) | ${r.language || '—'} | ${fmt(r.stargazers_count)} | ${fmt(r.forks_count)} | ${date(r.pushed_at)} |`)
-    .join('\n')
-  return `${TOP5_START}
-| 仓库 | 语言 | ⭐ | 🍴 | 最近更新 |
-|---|---|---:|---:|---|
-${rows}
-${TOP5_END}`
+function reposBlock (repos) {
+  if (!repos.length) return `${REPOS_START}\n暂无\n${REPOS_END}`
+  const lines = repos.map((r) => {
+    const name = `[**${r.name}**](${r.html_url})`
+    const lang = r.language ? ` \`${r.language}\`` : ''
+    const badges = `[![stars](${badge(r, 'stars')})](${r.html_url}) [![update](${badge(r, 'commit')})](${r.html_url})`
+    return `- ${name}${lang} &nbsp; ${badges}`
+  })
+  return `${REPOS_START}
+${lines.join('\n')}
+${REPOS_END}`
+}
+
+function contribBlock (repos) {
+  const list = repos.filter(Boolean)
+  if (!list.length) return `${CONTRIB_START}\n\n_暂无外部贡献，欢迎来 [blog](https://lucky95270.github.io) 逛逛。_\n\n${CONTRIB_END}`
+  const lines = list.map((r) => `- [${r.nameWithOwner}](${r.url})${r.isFork ? ' `fork`' : ''}`)
+  return `${CONTRIB_START}
+${lines.join('\n')}
+${CONTRIB_END}`
 }
 
 function postsBlock (posts) {
@@ -143,28 +127,29 @@ ${POSTS_END}`
 }
 
 async function main () {
-  const user = await api(`/users/${USER}`)
   const repos = await allRepos()
-  const stars = repos.reduce((s, r) => s + (r.stargazers_count || 0), 0)
-  const forks = repos.reduce((s, r) => s + (r.forks_count || 0), 0)
-  const top = [...repos].sort((a, b) => new Date(b.pushed_at) - new Date(a.pushed_at)).slice(0, 5)
-  const downloads = await releaseDownloads(repos)
-  const views = await blogViews()
-  const { weeks, total } = await contributions()
+  const own = repos.filter((r) => !r.fork)
+  const top = [...own]
+    .filter((r) => !r.archived)
+    .sort((a, b) => new Date(b.pushed_at) - new Date(a.pushed_at))
+    .slice(0, 5)
+  const contributed = (await contributionRepos()).filter((r) => r && !r.nameWithOwner.startsWith(`${USER}/`))
   const posts = await latestPosts()
 
-  const updated = new Date().toLocaleDateString('sv-SE')
   let readme = fs.readFileSync(README, 'utf8')
-  if (!readme.includes(START) || !readme.includes(END)) throw new Error('README 缺少 stats 标记')
-  if (!readme.includes(POSTS_START) || !readme.includes(POSTS_END)) throw new Error('README 缺少 posts 标记')
-  readme = readme.replace(new RegExp(`${START}[\\s\\S]*?${END}`), statsBlock({ repos: user.public_repos, stars, forks, downloads, views, posts: posts.length }))
-  if (!readme.includes(TOP5_START) || !readme.includes(TOP5_END)) throw new Error('README 缺少 top5 标记')
-  readme = readme.replace(new RegExp(`${TOP5_START}[\\s\\S]*?${TOP5_END}`), top5Block(top))
+  for (const [start, end, label] of [
+    [REPOS_START, REPOS_END, 'repos'],
+    [POSTS_START, POSTS_END, 'posts'],
+  ]) {
+    if (!readme.includes(start) || !readme.includes(end)) throw new Error(`README 缺少 ${label} 标记`)
+  }
+  readme = readme.replace(new RegExp(`${REPOS_START}[\\s\\S]*?${REPOS_END}`), reposBlock(top))
   readme = readme.replace(new RegExp(`${POSTS_START}[\\s\\S]*?${POSTS_END}`), postsBlock(posts))
-  if (!readme.includes(UPDATED_START) || !readme.includes(UPDATED_END)) throw new Error('README 缺少 updated 标记')
-  readme = readme.replace(new RegExp(`${UPDATED_START}[\\s\\S]*?${UPDATED_END}`), `${UPDATED_START}${updated}${UPDATED_END}`)
+  if (readme.includes(CONTRIB_START) && readme.includes(CONTRIB_END)) {
+    readme = readme.replace(new RegExp(`${CONTRIB_START}[\\s\\S]*?${CONTRIB_END}`), contribBlock(contributed))
+  }
   fs.writeFileSync(README, readme)
-  console.log(`updated: repos=${user.public_repos} stars=${stars} forks=${forks} downloads=${downloads} blogViews=${views} contributions=${total} posts=${posts.length}`)
+  console.log(`updated: own=${own.length} top=${top.map((r) => r.name).join(',')} contributed=${contributed.length} posts=${posts.length}`)
 }
 
 main().catch((err) => {
