@@ -1,9 +1,17 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="lucky95270 · 行到水穷处，坐看云起时" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" alt="" width="100%">
 </picture>
+
+<br>
+
+<h2>行到水穷处，坐看云起时。</h2>
+
+<sub>—— 王维《终南别业》</sub>
+
+<br>
 
 <img src="https://komarev.com/ghpvc/?username=lucky95270&label=profile%20views&color=3D6FD6&style=flat" alt="profile views">
 <img src="https://img.shields.io/github/followers/lucky95270?label=followers&color=3D6FD6" alt="followers">
@@ -12,49 +20,33 @@
 
 <br>
 
-<a href="https://lucky95270.github.io"><img src="https://img.shields.io/badge/Blog-lucky95270.github.io-3D6FD6?logo=jekyll&logoColor=white" alt="Blog"></a>
-<a href="https://lucky95270.github.io/feed.xml"><img src="https://img.shields.io/badge/RSS-feed-f26522?logo=rss&logoColor=white" alt="RSS"></a>
-
-<br><br>
-
-<img src="https://readme-typing-svg.demolab.com?font=Noto+Serif+SC&weight=500&size=18&pause=1400&color=3D6FD6&center=true&vCenter=true&width=520&lines=Building+quietly.+Verifying+loudly.;%E5%AE%89%E9%9D%99%E5%9C%B0%E6%9E%84%E5%BB%BA%EF%BC%8C%E5%A4%A7%E5%A3%B0%E5%9C%B0%E9%AA%8C%E6%94%B6%E3%80%82" alt="typing">
+[![Blog](https://img.shields.io/badge/Blog-lucky95270.github.io-3D6FD6?logo=jekyll&logoColor=white)](https://lucky95270.github.io)
+[![RSS](https://img.shields.io/badge/RSS-feed-f26522?logo=rss&logoColor=white)](https://lucky95270.github.io/feed.xml)
 
 </div>
 
 ---
 
+## 实时数据
+
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img src="assets/stats-light.svg" alt="个人数据面板" width="100%">
-</picture>
+[![GitHub stats](https://github-readme-stats.vercel.app/api?username=lucky95270&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github&include_all_commits=true)](https://github.com/lucky95270)
 
-<br>
+[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=lucky95270&layout=compact&hide_border=true&theme=github_dark&langs_count=8)](https://github.com/lucky95270)
+
+[![Streak](https://streak-stats.demolab.com?user=lucky95270&theme=github-dark&hide_border=true)](https://github.com/lucky95270)
+
+[![Trophy](https://github-profile-trophy.vercel.app/?username=lucky95270&theme=algolia&column=7&no-frame=true&no-bg=true)](https://github.com/lucky95270)
+
+[![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=lucky95270&theme=github-compact&hide_border=true&area=true)](https://github.com/lucky95270)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/sparkline-dark.svg">
-  <img src="assets/sparkline-light.svg" alt="近一年贡献曲线" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lucky95270/lucky95270/output/github-snake-dark.svg">
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/lucky95270/lucky95270/output/github-snake.svg">
 </picture>
 
 </div>
-
-<details>
-<summary>最活跃的 5 个仓库 · Top 5 active repositories</summary>
-
-<!-- stats:start -->
-| 仓库 | 语言 | ⭐ | 🍴 | 最近更新 |
-|---|---|---:|---:|---|
-| [lucky95270](https://github.com/lucky95270/lucky95270) | JavaScript | 0 | 0 | 2026-12-12 |
-| [lucky95270.github.io](https://github.com/lucky95270/lucky95270.github.io) | CSS | 0 | 0 | 2026-12-12 |
-| [skill-hub](https://github.com/lucky95270/skill-hub) | JavaScript | 0 | 0 | 2026-12-12 |
-| [dsh-Go](https://github.com/lucky95270/dsh-Go) | — | 0 | 0 | 2026-12-12 |
-| [edgeever](https://github.com/lucky95270/edgeever) | TypeScript | 0 | 0 | 2026-12-11 |
-
-<sub>项目数 1,286 · 合计 9 stars / 5 forks / 54 downloads · 数据由 GitHub Actions 每日自动刷新</sub>
-<!-- stats:end -->
-
-</details>
 
 ## 最近写作
 
@@ -64,11 +56,36 @@
 - [安全边界：AI 帮你点外卖，但不替你付款](https://lucky95270.github.io/2026/12/12/safety-boundaries/) · 2026-12-12
 <!-- posts:end -->
 
+<details>
+<summary>📊 点开展开 · 汇总数据与最活跃的 5 个仓库（自动更新）</summary>
+
+<!-- stats:start -->
+| 仓库 | 语言 | ⭐ | 🍴 | 最近更新 |
+|---|---|---:|---:|---|
+| [lucky95270](https://github.com/lucky95270/lucky95270) | JavaScript | 0 | 0 | 2026-12-12 |
+| [lucky95270.github.io](https://github.com/lucky95270/lucky95270.github.io) | CSS | 0 | 0 | 2026-12-12 |
+| [skill-hub](https://github.com/lucky95270/skill-hub) | JavaScript | 1 | 0 | 2026-12-12 |
+| [dsh-Go](https://github.com/lucky95270/dsh-Go) | — | 0 | 0 | 2026-12-12 |
+| [edgeever](https://github.com/lucky95270/edgeever) | TypeScript | 0 | 0 | 2026-12-11 |
+
+<sub>项目数 1,286 · 合计 10 stars / 5 forks / 54 downloads · 数据由 GitHub Actions 每日自动刷新</sub>
+<!-- stats:end -->
+
+</details>
+
+<details>
+<summary>⚙️ 这个主页是如何自动更新的？</summary>
+
+- **实时徽章与卡片**：由 shields / github-readme-stats / streak / activity-graph / trophy 等服务在每次加载时即时渲染，数字就是最新值。
+- **最近写作**：GitHub Actions 定时抓取博客 RSS 自动写入。
+- **汇总数据**：GitHub Actions 定时调用 GitHub API，刷新项目数、Stars、Forks、下载量与最活跃仓库。
+- **贡献蛇**：每天自动生成明暗两套动画。
+- **交互**：点按上面的折叠区即可展开；所有卡片都可点击进入对应仓库或博客。
+
+</details>
+
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lucky95270/lucky95270/output/github-snake-dark.svg">
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/lucky95270/lucky95270/output/github-snake.svg">
-</picture>
+<sub>Last auto-updated: <!-- updated:start -->2026-12-12 CST<!-- updated:end --></sub>
 
 </div>

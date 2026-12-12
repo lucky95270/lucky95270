@@ -4,7 +4,6 @@
 //   GITHUB_TOKEN=xxx node tools/update-stats.mjs
 import fs from 'node:fs'
 import path from 'node:path'
-import { banner, stats, monthly } from './make-svg.mjs'
 
 const USER = 'lucky95270'
 const TOKEN = process.env.GITHUB_TOKEN || process.env.GH_TOKEN || ''
@@ -16,6 +15,8 @@ const END = '<!-- stats:end -->'
 const POSTS_START = '<!-- posts:start -->'
 const POSTS_END = '<!-- posts:end -->'
 const BLOG_FEED = 'https://lucky95270.github.io/feed.xml'
+const UPDATED_START = '<!-- updated:start -->'
+const UPDATED_END = '<!-- updated:end -->'
 const API = 'https://api.github.com'
 const GRAPHQL = 'https://api.github.com/graphql'
 
@@ -143,26 +144,13 @@ async function main () {
   const posts = await latestPosts()
 
   const updated = new Date().toLocaleDateString('sv-SE', { timeZone: 'Asia/Shanghai' }) + ' CST'
-  const metrics = [
-    { label: 'REPOSITORIES', value: fmt(user.public_repos || repos.length), caption: '公开仓库' },
-    { label: 'STARS', value: fmt(stars), caption: '累计星标' },
-    { label: 'FORKS', value: fmt(forks), caption: '累计复刻' },
-    { label: 'DOWNLOADS', value: fmt(downloads), caption: '发行下载' },
-    { label: 'BLOG VIEWS', value: fmt(views), caption: '博客访问' },
-  ]
-
-  fs.mkdirSync(ASSETS, { recursive: true })
-  for (const theme of ['light', 'dark']) {
-    fs.writeFileSync(path.join(ASSETS, `banner-${theme}.svg`), banner(theme))
-    fs.writeFileSync(path.join(ASSETS, `stats-${theme}.svg`), stats(theme, metrics, updated))
-    fs.writeFileSync(path.join(ASSETS, `sparkline-${theme}.svg`), monthly(theme, weeks, total))
-  }
-
   let readme = fs.readFileSync(README, 'utf8')
   if (!readme.includes(START) || !readme.includes(END)) throw new Error('README 缺少 stats 标记')
   if (!readme.includes(POSTS_START) || !readme.includes(POSTS_END)) throw new Error('README 缺少 posts 标记')
   readme = readme.replace(new RegExp(`${START}[\\s\\S]*?${END}`), statsBlock({ repos: user.public_repos, stars, forks, downloads, top }))
   readme = readme.replace(new RegExp(`${POSTS_START}[\\s\\S]*?${POSTS_END}`), postsBlock(posts))
+  if (!readme.includes(UPDATED_START) || !readme.includes(UPDATED_END)) throw new Error('README 缺少 updated 标记')
+  readme = readme.replace(new RegExp(`${UPDATED_START}[\\s\\S]*?${UPDATED_END}`), `${UPDATED_START}${updated}${UPDATED_END}`)
   fs.writeFileSync(README, readme)
   console.log(`updated: repos=${user.public_repos} stars=${stars} forks=${forks} downloads=${downloads} blogViews=${views} contributions=${total} posts=${posts.length}`)
 }
