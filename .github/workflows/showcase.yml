@@ -1,0 +1,41 @@
+name: Sync showcase selection
+
+on:
+  issues:
+    types: [edited, opened, reopened]
+  workflow_dispatch:
+  schedule:
+    - cron: '0 3 * * *'
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  sync:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Sync selected repos
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPO: ${{ github.repository }}
+        run: node tools/update-showcase.mjs
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md SHOWCASE.md
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "chore: 同步主页展示的仓库选择"
+            git push
+          fi

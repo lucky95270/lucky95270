@@ -127,32 +127,13 @@ ${POSTS_END}`
 }
 
 async function main () {
-  const repos = await allRepos()
-  const own = repos.filter((r) => !r.fork)
-  const EXCLUDE = new Set(['lucky95270', 'lucky95270.github.io'])
-  const top = [...own]
-    .filter((r) => !r.archived && !EXCLUDE.has(r.name) && r.name.length <= 32)
-    .sort((a, b) => new Date(b.pushed_at) - new Date(a.pushed_at))
-    .slice(0, 5)
-  const contributed = (await contributionRepos()).filter((r) => r && !r.nameWithOwner.startsWith(`${USER}/`))
   const posts = await latestPosts()
-
   let readme = fs.readFileSync(README, 'utf8')
-  for (const [start, end, label] of [
-    [REPOS_START, REPOS_END, 'repos'],
-    [POSTS_START, POSTS_END, 'posts'],
-  ]) {
-    if (!readme.includes(start) || !readme.includes(end)) throw new Error(`README 缺少 ${label} 标记`)
-  }
-  readme = readme.replace(new RegExp(`${REPOS_START}[\\s\\S]*?${REPOS_END}`), reposBlock(top))
+  if (!readme.includes(POSTS_START) || !readme.includes(POSTS_END)) throw new Error('README 缺少 posts 标记')
   readme = readme.replace(new RegExp(`${POSTS_START}[\\s\\S]*?${POSTS_END}`), postsBlock(posts))
-  if (readme.includes(CONTRIB_START) && readme.includes(CONTRIB_END)) {
-    readme = readme.replace(new RegExp(`${CONTRIB_START}[\\s\\S]*?${CONTRIB_END}`), contribBlock(contributed))
-  }
   fs.writeFileSync(README, readme)
-  console.log(`updated: own=${own.length} top=${top.map((r) => r.name).join(',')} contributed=${contributed.length} posts=${posts.length}`)
+  console.log(`posts updated: ${posts.length}`)
 }
-
 main().catch((err) => {
   console.error(err)
   process.exit(1)

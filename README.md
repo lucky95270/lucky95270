@@ -21,7 +21,7 @@
 
 ## 🧑‍💻 我的仓库
 
-<sub>原创项目，按最近更新排序；点仓库名或 ⭐ 徽章进入项目，右上角一键 Star。星标与更新时间实时刷新。</sub>
+<sub>在 [展示清单 Issue](<!-- issue-link:start -->https://github.com/lucky95270/lucky95270/issues/1<!-- issue-link:end -->) 里点击勾选要展示的项目；全部候选见 [SHOWCASE.md](SHOWCASE.md)。勾选后主页自动更新。</sub>
 
 <!-- repos:start -->
 - [**skill-hub**](https://github.com/lucky95270/skill-hub) `JavaScript` &nbsp; [![stars](https://img.shields.io/github/stars/lucky95270/skill-hub?style=social)](https://github.com/lucky95270/skill-hub) [![update](https://img.shields.io/github/last-commit/lucky95270/skill-hub?style=flat-square&color=E83E8C&label=%E6%9B%B4%E6%96%B0)](https://github.com/lucky95270/skill-hub)
