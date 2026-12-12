@@ -12,6 +12,8 @@ const README = path.join(ROOT, 'README.md')
 const ASSETS = path.join(ROOT, 'assets')
 const START = '<!-- stats:start -->'
 const END = '<!-- stats:end -->'
+const TOP5_START = '<!-- top5:start -->'
+const TOP5_END = '<!-- top5:end -->'
 const POSTS_START = '<!-- posts:start -->'
 const POSTS_END = '<!-- posts:end -->'
 const BLOG_FEED = 'https://lucky95270.github.io/feed.xml'
@@ -112,17 +114,25 @@ async function latestPosts () {
   }
 }
 
-function statsBlock ({ repos, stars, forks, downloads, top }) {
+function statsBlock ({ repos, stars, forks, downloads, views, posts }) {
+  return `${START}
+<div align="center">
+
+🧩 **${fmt(repos)}** 仓库 &nbsp;·&nbsp; ⭐ **${fmt(stars)}** Stars &nbsp;·&nbsp; 🍴 **${fmt(forks)}** Forks &nbsp;·&nbsp; ⬇️ **${fmt(downloads)}** 下载 &nbsp;·&nbsp; 👀 **${fmt(views)}** 博客访问 &nbsp;·&nbsp; 📝 **${fmt(posts)}** 文章
+
+</div>
+${END}`
+}
+
+function top5Block (top) {
   const rows = top
     .map((r) => `| [${r.name}](${r.html_url}) | ${r.language || '—'} | ${fmt(r.stargazers_count)} | ${fmt(r.forks_count)} | ${date(r.pushed_at)} |`)
     .join('\n')
-  return `${START}
+  return `${TOP5_START}
 | 仓库 | 语言 | ⭐ | 🍴 | 最近更新 |
 |---|---|---:|---:|---|
 ${rows}
-
-<sub>项目数 ${fmt(repos)} · 合计 ${fmt(stars)} stars / ${fmt(forks)} forks / ${fmt(downloads)} downloads · 数据由 GitHub Actions 每日自动刷新</sub>
-${END}`
+${TOP5_END}`
 }
 
 function postsBlock (posts) {
@@ -143,11 +153,13 @@ async function main () {
   const { weeks, total } = await contributions()
   const posts = await latestPosts()
 
-  const updated = new Date().toLocaleDateString('sv-SE', { timeZone: 'Asia/Shanghai' }) + ' CST'
+  const updated = new Date().toLocaleDateString('sv-SE')
   let readme = fs.readFileSync(README, 'utf8')
   if (!readme.includes(START) || !readme.includes(END)) throw new Error('README 缺少 stats 标记')
   if (!readme.includes(POSTS_START) || !readme.includes(POSTS_END)) throw new Error('README 缺少 posts 标记')
-  readme = readme.replace(new RegExp(`${START}[\\s\\S]*?${END}`), statsBlock({ repos: user.public_repos, stars, forks, downloads, top }))
+  readme = readme.replace(new RegExp(`${START}[\\s\\S]*?${END}`), statsBlock({ repos: user.public_repos, stars, forks, downloads, views, posts: posts.length }))
+  if (!readme.includes(TOP5_START) || !readme.includes(TOP5_END)) throw new Error('README 缺少 top5 标记')
+  readme = readme.replace(new RegExp(`${TOP5_START}[\\s\\S]*?${TOP5_END}`), top5Block(top))
   readme = readme.replace(new RegExp(`${POSTS_START}[\\s\\S]*?${POSTS_END}`), postsBlock(posts))
   if (!readme.includes(UPDATED_START) || !readme.includes(UPDATED_END)) throw new Error('README 缺少 updated 标记')
   readme = readme.replace(new RegExp(`${UPDATED_START}[\\s\\S]*?${UPDATED_END}`), `${UPDATED_START}${updated}${UPDATED_END}`)
