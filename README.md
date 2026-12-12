@@ -56,19 +56,15 @@
 
 ## 我的博客
 
-**<a href="https://lucky95270.github.io">lucky95270.github.io</a>** · [RSS 订阅](https://lucky95270.github.io/feed.xml)
-
-<sub>主题名从博客自动抓取，按作品类型分组、一行一个，可按类型与日期排序。</sub>
+<sub>主题从博客 RSS 自动抓取，按作品类型分组、一行一个；点「博客地址」徽章进入博客。</sub>
 
 <!-- blog:start -->
-| 博客地址 | 作品类型 | 主题 | 日期 |
-|---|---|---|---|
-| [lucky95270.github.io](https://lucky95270.github.io) | AI 智能体 · 交互设计 | [一句话接口：把意图变成动作](https://lucky95270.github.io/2026/12/12/one-sentence-interface/) | 2026-12-12 |
-| [lucky95270.github.io](https://lucky95270.github.io) | AI 智能体 · 智能体实践 | [让 AI 学会操作真实设备](https://lucky95270.github.io/2026/12/12/agents-on-real-devices/) | 2026-12-12 |
-| [lucky95270.github.io](https://lucky95270.github.io) | 安全边界 · AI 智能体 | [安全边界：AI 帮你点外卖，但不替你付款](https://lucky95270.github.io/2026/12/12/safety-boundaries/) | 2026-12-12 |
+| 博客地址 | 作品类型 | 主题 |
+|---|---|---|
+| [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%BE%AE%E5%85%89%E9%9B%86-8A2BE2?style=flat-square)](https://lucky95270.github.io) | AI 智能体 · 交互设计 | [一句话接口：把意图变成动作](https://lucky95270.github.io/2026/12/12/one-sentence-interface/) |
+| [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%BE%AE%E5%85%89%E9%9B%86-8A2BE2?style=flat-square)](https://lucky95270.github.io) | AI 智能体 · 智能体实践 | [让 AI 学会操作真实设备](https://lucky95270.github.io/2026/12/12/agents-on-real-devices/) |
+| [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%BE%AE%E5%85%89%E9%9B%86-8A2BE2?style=flat-square)](https://lucky95270.github.io) | 安全边界 · AI 智能体 | [安全边界：AI 帮你点外卖，但不替你付款](https://lucky95270.github.io/2026/12/12/safety-boundaries/) |
 <!-- blog:end -->
-
-<p align="center">[🌐 阅读全部文章 →](https://lucky95270.github.io)</p>
 
 ## 活跃度
 

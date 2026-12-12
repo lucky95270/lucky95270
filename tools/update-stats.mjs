@@ -143,14 +143,14 @@ function blogBlock (posts) {
     if (ta !== 0) return ta
     return String(b.date).localeCompare(String(a.date))
   })
+  const addr = `[![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%BE%AE%E5%85%89%E9%9B%86-8A2BE2?style=flat-square)](${BLOG_URL})`
   const rows = sorted.map((p) => {
-    const addr = `[lucky95270.github.io](${BLOG_URL})`
     const cats = p.cats.map((c) => order.typeLabels?.[c] || `\`${c}\``).join(' · ')
-    return `| ${addr} | ${cats} | [${p.title}](${p.link}) | ${p.date} |`
+    return `| ${addr} | ${cats} | [${p.title}](${p.link}) |`
   })
   return `${BLOG_START}
-| 博客地址 | 作品类型 | 主题 | 日期 |
-|---|---|---|---|
+| 博客地址 | 作品类型 | 主题 |
+|---|---|---|
 ${rows.join('\n')}
 ${BLOG_END}`
 }
