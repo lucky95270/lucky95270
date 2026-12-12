@@ -1,18 +1,18 @@
 # 主页展示候选仓库
 
 > 勾选操作在 Issue「📌 主页仓库展示清单」里完成，本文件是候选清单的镜像。
-> 当前展示 **5** 个 / 共 36 个候选。
+> 当前展示 **1** 个 / 共 36 个候选。
 
 | 状态 | 仓库 | 语言 |
 |---:|---|---|
 | ✅ | [skill-hub](https://github.com/lucky95270/skill-hub) | JavaScript |
-| ✅ | [git-switcher](https://github.com/lucky95270/git-switcher) | — |
-| ✅ | [k8s-installs](https://github.com/lucky95270/k8s-installs) | — |
-| ✅ | [seatalk_alert](https://github.com/lucky95270/seatalk_alert) | — |
-| ✅ | [k8s-multipass-ansible](https://github.com/lucky95270/k8s-multipass-ansible) | — |
 | ⬜ | [lucky95270](https://github.com/lucky95270/lucky95270) | JavaScript |
 | ⬜ | [lucky95270.github.io](https://github.com/lucky95270/lucky95270.github.io) | CSS |
+| ⬜ | [git-switcher](https://github.com/lucky95270/git-switcher) | — |
 | ⬜ | [Ubuntu-20.04.6-ansible-install-k8s-kubeadm-containerd-on-line-deploy](https://github.com/lucky95270/Ubuntu-20.04.6-ansible-install-k8s-kubeadm-containerd-on-line-deploy) | Jinja |
+| ⬜ | [k8s-installs](https://github.com/lucky95270/k8s-installs) | — |
+| ⬜ | [seatalk_alert](https://github.com/lucky95270/seatalk_alert) | — |
+| ⬜ | [k8s-multipass-ansible](https://github.com/lucky95270/k8s-multipass-ansible) | — |
 | ⬜ | [ansible-k8s-setup](https://github.com/lucky95270/ansible-k8s-setup) | — |
 | ⬜ | [Ubuntu-20.04.6-ansible-k8s-kubeadm-on-line-deploy](https://github.com/lucky95270/Ubuntu-20.04.6-ansible-k8s-kubeadm-on-line-deploy) | — |
 | ⬜ | [ansible-install-k8s-5](https://github.com/lucky95270/ansible-install-k8s-5) | — |
