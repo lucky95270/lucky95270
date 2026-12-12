@@ -6,7 +6,7 @@
 
 <br>
 
-<sub>AI agent engineering · 让 AI 学会操作真实设备 · 在 <a href="https://lucky95270.github.io">《微光集》</a> 写作</sub>
+<sub>AI agent engineering · 让 AI 学会操作真实设备 · 在 <a href="https://lucky95270.github.io">个人博客</a> 写作</sub>
 
 <br>
 
