@@ -52,6 +52,7 @@
 
 ## 我的博客
 
+https://lucky95270.github.io
 <sub>主题从博客 RSS 自动抓取，按作品类型分组、一行一个；点「博客地址」徽章进入博客。</sub>
 
 <!-- blog:start -->
