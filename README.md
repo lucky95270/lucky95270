@@ -23,6 +23,10 @@
 [![Blog](https://img.shields.io/badge/Blog-lucky95270.github.io-3D6FD6?logo=jekyll&logoColor=white)](https://lucky95270.github.io)
 [![RSS](https://img.shields.io/badge/RSS-feed-f26522?logo=rss&logoColor=white)](https://lucky95270.github.io/feed.xml)
 
+<br>
+
+[实时数据](#实时数据) · [最近写作](#最近写作) · [关于本页](#%EF%B8%8F-这个主页是如何自动更新的)
+
 </div>
 
 ---
