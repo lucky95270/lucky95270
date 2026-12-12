@@ -1,7 +1,7 @@
 # 主页展示候选仓库
 
 > 勾选操作在 Issue「📌 主页仓库展示清单」里完成，本文件是候选清单的镜像。
-> 当前展示 **6** 个 / 共 36 个候选。
+> 当前展示 **5** 个 / 共 36 个候选。
 
 | 状态 | 仓库 | 语言 | ⭐ | 最近更新 |
 |---:|---|---|---:|---|
@@ -10,7 +10,6 @@
 | ✅ | [k8s-installs](https://github.com/lucky95270/k8s-installs) | — | 0 | 2025-07-10 |
 | ✅ | [seatalk_alert](https://github.com/lucky95270/seatalk_alert) | — | 0 | 2025-07-07 |
 | ✅ | [k8s-multipass-ansible](https://github.com/lucky95270/k8s-multipass-ansible) | — | 0 | 2025-06-27 |
-| ✅ | [docker-compose](https://github.com/lucky95270/docker-compose) | Erlang | 1 | 2023-12-13 |
 | ⬜ | [lucky95270](https://github.com/lucky95270/lucky95270) | JavaScript | 1 | 2026-12-12 |
 | ⬜ | [lucky95270.github.io](https://github.com/lucky95270/lucky95270.github.io) | CSS | 1 | 2026-12-12 |
 | ⬜ | [Ubuntu-20.04.6-ansible-install-k8s-kubeadm-containerd-on-line-deploy](https://github.com/lucky95270/Ubuntu-20.04.6-ansible-install-k8s-kubeadm-containerd-on-line-deploy) | Jinja | 0 | 2025-08-19 |
@@ -35,6 +34,7 @@
 | ⬜ | [new-pac-wiki](https://github.com/lucky95270/new-pac-wiki) | — | 1 | 2023-12-21 |
 | ⬜ | [idea-config](https://github.com/lucky95270/idea-config) | — | 0 | 2023-12-13 |
 | ⬜ | [small-tools](https://github.com/lucky95270/small-tools) | Java | 0 | 2023-12-13 |
+| ⬜ | [docker-compose](https://github.com/lucky95270/docker-compose) | Erlang | 1 | 2023-12-13 |
 | ⬜ | [exe](https://github.com/lucky95270/exe) | — | 1 | 2023-12-13 |
 | ⬜ | [DevSecOps-202306](https://github.com/lucky95270/DevSecOps-202306) | — | 1 | 2023-11-10 |
 | ⬜ | [ansible-role-iptables](https://github.com/lucky95270/ansible-role-iptables) | — | 0 | 2023-06-05 |
