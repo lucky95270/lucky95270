@@ -81,6 +81,8 @@ profile · lucky95270
 | `mobile-douyin` | Douyin page map, video data reading, failure recovery | Android | Available |
 | `mobile-12306` | Railway 12306 booking flow that stops before payment | Android | Available |
 | `mobile-apps` | System routes: maps, settings, calendar, share, clipboard | Android | Available |
+
+> Plus 9 more: `mobile-goal` (one-sentence orchestration), `mobile-transfer`, `mobile-search`, `mobile-note`, `mobile-notify`, `mobile-file`, `mobile-delivery` (food delivery), `mobile-checkin` (attendance), `mobile-alarm`. 10 languages · star gate · one-click deploy.
 | `dsh-go` | Phone control harness for DSH | Android | In use |
 | `local-phone-deck` | Local DSH plugin: a control deck for phone automation | DSH (local plugin) | In use |
 

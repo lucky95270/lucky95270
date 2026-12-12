@@ -81,6 +81,8 @@
 | `mobile-douyin` | 抖音页面地图、视频数据读法、失败恢复 | Android | 可用 |
 | `mobile-12306` | 铁路 12306 购票流程，在支付前停下 | Android | 可用 |
 | `mobile-apps` | 系统能力：地图、设置、日历、分享、剪贴板 | Android | 可用 |
+
+> 另有 9 个技能：`mobile-goal`（一句话编排）、`mobile-transfer`、`mobile-search`、`mobile-note`、`mobile-notify`、`mobile-file`、`mobile-delivery`（点外卖）、`mobile-checkin`（打卡）、`mobile-alarm`。10 种语言 · 点赞检查 · 一键部署。
 | `dsh-go` | DSH 的手机操控底座 | Android | 在用 |
 | `local-phone-deck` | DSH 本地插件：手机自动化操控台 | DSH 本地插件 | 在用 |
 
