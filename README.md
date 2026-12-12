@@ -42,6 +42,7 @@
 
 ---
 
+
 ## 我的仓库
 
 <sub>在 [展示清单 Issue](<!-- issue-link:start -->https://github.com/lucky95270/lucky95270/issues/1<!-- issue-link:end -->) 里勾选要展示的项目；全部候选见 [SHOWCASE.md](SHOWCASE.md)。点仓库名进入项目。</sub>
@@ -50,9 +51,11 @@
 - [**skill-hub**](https://github.com/lucky95270/skill-hub) `JavaScript`
 <!-- repos:end -->
 
+
 ## 我的博客
 
 https://lucky95270.github.io
+
 <sub>主题从博客 RSS 自动抓取，按作品类型分组、一行一个；点「博客地址」徽章进入博客。</sub>
 
 <!-- blog:start -->
@@ -62,6 +65,7 @@ https://lucky95270.github.io
 | [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%8D%9A%E5%AE%A2%E5%9C%B0%E5%9D%80-8A2BE2?style=flat-square)](https://lucky95270.github.io) | AI 智能体 · 智能体实践 | [让 AI 学会操作真实设备](https://lucky95270.github.io/2026/12/12/agents-on-real-devices/) |
 | [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%8D%9A%E5%AE%A2%E5%9C%B0%E5%9D%80-8A2BE2?style=flat-square)](https://lucky95270.github.io) | 安全边界 · AI 智能体 | [安全边界：AI 帮你点外卖，但不替你付款](https://lucky95270.github.io/2026/12/12/safety-boundaries/) |
 <!-- blog:end -->
+
 
 ## 活跃度
 
@@ -75,6 +79,7 @@ https://lucky95270.github.io
 </picture>
 
 </div>
+
 
 ## 实时数据
 
