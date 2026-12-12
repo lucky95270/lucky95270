@@ -6,12 +6,12 @@
 
 <br>
 
-<sub>AI agent engineering · 让 AI 学会操作真实设备 · 长期写作者</sub>
+<sub>AI agent engineering · 让 AI 学会操作真实设备 · 在《微光集》写作</sub>
 
 <br>
 
-[![Blog](https://img.shields.io/badge/Blog-lucky95270.github.io-8A2BE2?logo=jekyll&logoColor=white&style=flat-square)](https://lucky95270.github.io)
-[![RSS](https://img.shields.io/badge/RSS-feed-FF9F1C?logo=rss&logoColor=white&style=flat-square)](https://lucky95270.github.io/feed.xml)
+[![博客](https://img.shields.io/badge/%E5%8D%9A%E5%AE%A2-lucky95270.github.io-8A2BE2?style=for-the-badge&logo=jekyll&logoColor=white)](https://lucky95270.github.io)
+[![RSS](https://img.shields.io/badge/RSS-%E8%AE%A2%E9%98%85-f26522?style=for-the-badge&logo=rss&logoColor=white)](https://lucky95270.github.io/feed.xml)
 
 <br>
 
@@ -21,7 +21,7 @@
 
 <br><br>
 
-[仓库](#我的仓库) · [写作](#最近写作) · [活跃度](#活跃度) · [数据](#实时数据)
+[仓库](#我的仓库) · [博客](#最近写作) · [活跃度](#活跃度) · [数据](#实时数据)
 
 <br>
 
@@ -56,11 +56,15 @@
 
 ## 最近写作
 
+<sub>《微光集》写 AI 智能体、一句话接口与安全自动化 —— 阅读全部文章：[lucky95270.github.io](https://lucky95270.github.io) · [RSS 订阅](https://lucky95270.github.io/feed.xml)</sub>
+
 <!-- posts:start -->
 - [一句话接口：把意图变成动作](https://lucky95270.github.io/2026/12/12/one-sentence-interface/) · 2026-12-12
 - [让 AI 学会操作真实设备](https://lucky95270.github.io/2026/12/12/agents-on-real-devices/) · 2026-12-12
 - [安全边界：AI 帮你点外卖，但不替你付款](https://lucky95270.github.io/2026/12/12/safety-boundaries/) · 2026-12-12
 <!-- posts:end -->
+
+<p align="center">[🌐 阅读全部文章 →](https://lucky95270.github.io)</p>
 
 ## 活跃度
 
