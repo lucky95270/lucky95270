@@ -47,13 +47,13 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=lucky95270&theme=algolia&column=7&no-frame=true&no-bg=true">
-  <img src="https://github-profile-trophy.vercel.app/?username=lucky95270&theme=flat&column=7&no-frame=true&no-bg=true" alt="Trophy">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lucky95270&theme=github_dark">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lucky95270&theme=github" alt="Profile summary">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=lucky95270&theme=github-dark&hide_border=true&area=true">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lucky95270&theme=github&hide_border=true&area=true" alt="Activity graph">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=lucky95270&theme=github_dark&utcOffset=8">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=lucky95270&theme=github&utcOffset=8" alt="Productive time">
 </picture>
 
 <picture>
