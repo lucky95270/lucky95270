@@ -90,7 +90,7 @@ async function latestPosts () {
 const badge = (repo, kind) => {
   const full = repo.full_name
   const map = {
-    stars: `https://img.shields.io/github/stars/${full}?style=flat-square&color=8A2BE2&label=%E2%AD%90`,
+    stars: `https://img.shields.io/github/stars/${full}?style=social`,
     forks: `https://img.shields.io/github/forks/${full}?style=flat-square&color=2EC4B6&label=%F0%9F%8D%B4`,
     commit: `https://img.shields.io/github/last-commit/${full}?style=flat-square&color=E83E8C&label=%E6%9B%B4%E6%96%B0`,
   }
