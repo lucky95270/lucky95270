@@ -6,6 +6,10 @@
 
 <br>
 
+<sub>AI agent engineering · 让 AI 学会操作真实设备 · 长期写作者</sub>
+
+<br>
+
 [![Blog](https://img.shields.io/badge/Blog-lucky95270.github.io-8A2BE2?logo=jekyll&logoColor=white&style=flat-square)](https://lucky95270.github.io)
 [![RSS](https://img.shields.io/badge/RSS-feed-FF9F1C?logo=rss&logoColor=white&style=flat-square)](https://lucky95270.github.io/feed.xml)
 
@@ -18,6 +22,21 @@
 <br><br>
 
 [仓库](#我的仓库) · [写作](#最近写作) · [活跃度](#活跃度) · [数据](#实时数据)
+
+<br>
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white&style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=flat-square)
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=flat-square)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white&style=flat-square)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?logo=ansible&logoColor=white&style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=flat-square)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white&style=flat-square)
+
+<br>
+
+<sub>🧭 现在：把 AI 技能库扩展到 Web 与桌面 · 写作「一句话接口」系列</sub>
 
 </div>
 
