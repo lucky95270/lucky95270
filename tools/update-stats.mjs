@@ -143,7 +143,7 @@ function blogBlock (posts) {
     if (ta !== 0) return ta
     return String(b.date).localeCompare(String(a.date))
   })
-  const addr = `[![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%BE%AE%E5%85%89%E9%9B%86-8A2BE2?style=flat-square)](${BLOG_URL})`
+  const addr = `[![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%8D%9A%E5%AE%A2%E5%9C%B0%E5%9D%80-8A2BE2?style=flat-square)](${BLOG_URL})`
   const rows = sorted.map((p) => {
     const cats = p.cats.map((c) => order.typeLabels?.[c] || `\`${c}\``).join(' · ')
     return `| ${addr} | ${cats} | [${p.title}](${p.link}) |`

@@ -61,9 +61,9 @@
 <!-- blog:start -->
 | 博客地址 | 作品类型 | 主题 |
 |---|---|---|
-| [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%BE%AE%E5%85%89%E9%9B%86-8A2BE2?style=flat-square)](https://lucky95270.github.io) | AI 智能体 · 交互设计 | [一句话接口：把意图变成动作](https://lucky95270.github.io/2026/12/12/one-sentence-interface/) |
-| [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%BE%AE%E5%85%89%E9%9B%86-8A2BE2?style=flat-square)](https://lucky95270.github.io) | AI 智能体 · 智能体实践 | [让 AI 学会操作真实设备](https://lucky95270.github.io/2026/12/12/agents-on-real-devices/) |
-| [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%BE%AE%E5%85%89%E9%9B%86-8A2BE2?style=flat-square)](https://lucky95270.github.io) | 安全边界 · AI 智能体 | [安全边界：AI 帮你点外卖，但不替你付款](https://lucky95270.github.io/2026/12/12/safety-boundaries/) |
+| [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%8D%9A%E5%AE%A2%E5%9C%B0%E5%9D%80-8A2BE2?style=flat-square)](https://lucky95270.github.io) | AI 智能体 · 交互设计 | [一句话接口：把意图变成动作](https://lucky95270.github.io/2026/12/12/one-sentence-interface/) |
+| [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%8D%9A%E5%AE%A2%E5%9C%B0%E5%9D%80-8A2BE2?style=flat-square)](https://lucky95270.github.io) | AI 智能体 · 智能体实践 | [让 AI 学会操作真实设备](https://lucky95270.github.io/2026/12/12/agents-on-real-devices/) |
+| [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%8D%9A%E5%AE%A2%E5%9C%B0%E5%9D%80-8A2BE2?style=flat-square)](https://lucky95270.github.io) | 安全边界 · AI 智能体 | [安全边界：AI 帮你点外卖，但不替你付款](https://lucky95270.github.io/2026/12/12/safety-boundaries/) |
 <!-- blog:end -->
 
 ## 活跃度
