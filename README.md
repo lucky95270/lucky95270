@@ -15,19 +15,23 @@
 [![followers](https://img.shields.io/github/followers/lucky95270?label=followers&color=2EC4B6&style=flat-square)](https://github.com/lucky95270?tab=followers)
 [![blog views](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fabacus.jasoncameron.dev%2Fget%2Flucky95270%2Fblog&query=%24.value&label=blog%20views&color=FF9F1C&style=flat-square)](https://lucky95270.github.io)
 
+<br><br>
+
+[仓库](#我的仓库) · [写作](#最近写作) · [活跃度](#活跃度) · [数据](#实时数据)
+
 </div>
 
 ---
 
-## 🧑‍💻 我的仓库
+## 我的仓库
 
-<sub>在 [展示清单 Issue](<!-- issue-link:start -->https://github.com/lucky95270/lucky95270/issues/1<!-- issue-link:end -->) 里点击勾选要展示的项目；全部候选见 [SHOWCASE.md](SHOWCASE.md)。勾选后主页自动更新，点仓库名即可进入项目。</sub>
+<sub>在 [展示清单 Issue](<!-- issue-link:start -->https://github.com/lucky95270/lucky95270/issues/1<!-- issue-link:end -->) 里勾选要展示的项目；全部候选见 [SHOWCASE.md](SHOWCASE.md)。点仓库名进入项目。</sub>
 
 <!-- repos:start -->
 - [**skill-hub**](https://github.com/lucky95270/skill-hub) `JavaScript`
 <!-- repos:end -->
 
-## ✍️ 最近写作
+## 最近写作
 
 <!-- posts:start -->
 - [一句话接口：把意图变成动作](https://lucky95270.github.io/2026/12/12/one-sentence-interface/) · 2026-12-12
@@ -35,7 +39,20 @@
 - [安全边界：AI 帮你点外卖，但不替你付款](https://lucky95270.github.io/2026/12/12/safety-boundaries/) · 2026-12-12
 <!-- posts:end -->
 
-## 📊 实时数据
+## 活跃度
+
+<sub>近一年贡献日历与提交活跃度，实时渲染。</sub>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lucky95270&theme=github_dark">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lucky95270&theme=github" alt="贡献活跃度">
+</picture>
+
+</div>
+
+## 实时数据
 
 <div align="center">
 
