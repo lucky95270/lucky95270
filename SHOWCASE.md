@@ -1,18 +1,18 @@
 # 主页展示候选仓库
 
 > 勾选操作在 Issue「📌 主页仓库展示清单」里完成，本文件是候选清单的镜像。
-> 当前展示 **1** 个 / 共 36 个候选。
+> 当前展示 **5** 个 / 共 36 个候选。
 
 | 状态 | 仓库 | 语言 | ⭐ | 最近更新 |
 |---:|---|---|---:|---|
 | ✅ | [skill-hub](https://github.com/lucky95270/skill-hub) | JavaScript | 0 | 2026-12-12 |
+| ✅ | [git-switcher](https://github.com/lucky95270/git-switcher) | — | 0 | 2025-09-01 |
+| ✅ | [k8s-installs](https://github.com/lucky95270/k8s-installs) | — | 0 | 2025-07-10 |
+| ✅ | [seatalk_alert](https://github.com/lucky95270/seatalk_alert) | — | 0 | 2025-07-07 |
+| ✅ | [k8s-multipass-ansible](https://github.com/lucky95270/k8s-multipass-ansible) | — | 0 | 2025-06-27 |
 | ⬜ | [lucky95270](https://github.com/lucky95270/lucky95270) | JavaScript | 1 | 2026-12-12 |
 | ⬜ | [lucky95270.github.io](https://github.com/lucky95270/lucky95270.github.io) | CSS | 1 | 2026-12-12 |
-| ⬜ | [git-switcher](https://github.com/lucky95270/git-switcher) | — | 0 | 2025-09-01 |
 | ⬜ | [Ubuntu-20.04.6-ansible-install-k8s-kubeadm-containerd-on-line-deploy](https://github.com/lucky95270/Ubuntu-20.04.6-ansible-install-k8s-kubeadm-containerd-on-line-deploy) | Jinja | 0 | 2025-08-19 |
-| ⬜ | [k8s-installs](https://github.com/lucky95270/k8s-installs) | — | 0 | 2025-07-10 |
-| ⬜ | [seatalk_alert](https://github.com/lucky95270/seatalk_alert) | — | 0 | 2025-07-07 |
-| ⬜ | [k8s-multipass-ansible](https://github.com/lucky95270/k8s-multipass-ansible) | — | 0 | 2025-06-27 |
 | ⬜ | [ansible-k8s-setup](https://github.com/lucky95270/ansible-k8s-setup) | — | 0 | 2025-06-11 |
 | ⬜ | [Ubuntu-20.04.6-ansible-k8s-kubeadm-on-line-deploy](https://github.com/lucky95270/Ubuntu-20.04.6-ansible-k8s-kubeadm-on-line-deploy) | — | 0 | 2025-06-11 |
 | ⬜ | [ansible-install-k8s-5](https://github.com/lucky95270/ansible-install-k8s-5) | — | 0 | 2025-04-10 |
