@@ -129,8 +129,9 @@ ${POSTS_END}`
 async function main () {
   const repos = await allRepos()
   const own = repos.filter((r) => !r.fork)
+  const EXCLUDE = new Set(['lucky95270', 'lucky95270.github.io'])
   const top = [...own]
-    .filter((r) => !r.archived)
+    .filter((r) => !r.archived && !EXCLUDE.has(r.name) && r.name.length <= 32)
     .sort((a, b) => new Date(b.pushed_at) - new Date(a.pushed_at))
     .slice(0, 5)
   const contributed = (await contributionRepos()).filter((r) => r && !r.nameWithOwner.startsWith(`${USER}/`))
