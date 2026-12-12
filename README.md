@@ -29,6 +29,10 @@
 
 <!-- repos:start -->
 - [**skill-hub**](https://github.com/lucky95270/skill-hub) `JavaScript`
+- [**git-switcher**](https://github.com/lucky95270/git-switcher)
+- [**k8s-installs**](https://github.com/lucky95270/k8s-installs)
+- [**seatalk_alert**](https://github.com/lucky95270/seatalk_alert)
+- [**k8s-multipass-ansible**](https://github.com/lucky95270/k8s-multipass-ansible)
 <!-- repos:end -->
 
 ## 最近写作
