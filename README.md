@@ -31,15 +31,30 @@
 
 <div align="center">
 
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=lucky95270&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github&include_all_commits=true)](https://github.com/lucky95270)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=lucky95270&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github&include_all_commits=true">
+  <img src="https://github-readme-stats.vercel.app/api?username=lucky95270&show_icons=true&hide_border=true&theme=default&rank_icon=github&include_all_commits=true" alt="GitHub stats">
+</picture>
 
-[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=lucky95270&layout=compact&hide_border=true&theme=github_dark&langs_count=8)](https://github.com/lucky95270)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=lucky95270&layout=compact&hide_border=true&theme=github_dark&langs_count=8">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucky95270&layout=compact&hide_border=true&theme=default&langs_count=8" alt="Top languages">
+</picture>
 
-[![Streak](https://streak-stats.demolab.com?user=lucky95270&theme=github-dark&hide_border=true)](https://github.com/lucky95270)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=lucky95270&theme=github-dark&hide_border=true">
+  <img src="https://streak-stats.demolab.com?user=lucky95270&theme=default&hide_border=true" alt="Streak">
+</picture>
 
-[![Trophy](https://github-profile-trophy.vercel.app/?username=lucky95270&theme=algolia&column=7&no-frame=true&no-bg=true)](https://github.com/lucky95270)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=lucky95270&theme=algolia&column=7&no-frame=true&no-bg=true">
+  <img src="https://github-profile-trophy.vercel.app/?username=lucky95270&theme=flat&column=7&no-frame=true&no-bg=true" alt="Trophy">
+</picture>
 
-[![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=lucky95270&theme=github-compact&hide_border=true&area=true)](https://github.com/lucky95270)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=lucky95270&theme=github-dark&hide_border=true&area=true">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lucky95270&theme=github&hide_border=true&area=true" alt="Activity graph">
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lucky95270/lucky95270/output/github-snake-dark.svg">
