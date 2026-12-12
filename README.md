@@ -21,14 +21,14 @@
 
 ## 🧑‍💻 我的仓库
 
-<sub>在 [展示清单 Issue](<!-- issue-link:start -->https://github.com/lucky95270/lucky95270/issues/1<!-- issue-link:end -->) 里点击勾选要展示的项目；全部候选见 [SHOWCASE.md](SHOWCASE.md)。勾选后主页自动更新。</sub>
+<sub>在 [展示清单 Issue](<!-- issue-link:start -->https://github.com/lucky95270/lucky95270/issues/1<!-- issue-link:end -->) 里点击勾选要展示的项目；全部候选见 [SHOWCASE.md](SHOWCASE.md)。勾选后主页自动更新，点仓库名即可进入项目。</sub>
 
 <!-- repos:start -->
-- [**skill-hub**](https://github.com/lucky95270/skill-hub) `JavaScript` &nbsp; [![stars](https://img.shields.io/github/stars/lucky95270/skill-hub?style=for-the-badge&color=8A2BE2&label=%E2%AD%90%20STAR)](https://github.com/lucky95270/skill-hub) [![update](https://img.shields.io/github/last-commit/lucky95270/skill-hub?style=flat-square&color=E83E8C&label=%E6%9B%B4%E6%96%B0)](https://github.com/lucky95270/skill-hub)
-- [**git-switcher**](https://github.com/lucky95270/git-switcher) &nbsp; [![stars](https://img.shields.io/github/stars/lucky95270/git-switcher?style=for-the-badge&color=8A2BE2&label=%E2%AD%90%20STAR)](https://github.com/lucky95270/git-switcher) [![update](https://img.shields.io/github/last-commit/lucky95270/git-switcher?style=flat-square&color=E83E8C&label=%E6%9B%B4%E6%96%B0)](https://github.com/lucky95270/git-switcher)
-- [**k8s-installs**](https://github.com/lucky95270/k8s-installs) &nbsp; [![stars](https://img.shields.io/github/stars/lucky95270/k8s-installs?style=for-the-badge&color=8A2BE2&label=%E2%AD%90%20STAR)](https://github.com/lucky95270/k8s-installs) [![update](https://img.shields.io/github/last-commit/lucky95270/k8s-installs?style=flat-square&color=E83E8C&label=%E6%9B%B4%E6%96%B0)](https://github.com/lucky95270/k8s-installs)
-- [**seatalk_alert**](https://github.com/lucky95270/seatalk_alert) &nbsp; [![stars](https://img.shields.io/github/stars/lucky95270/seatalk_alert?style=for-the-badge&color=8A2BE2&label=%E2%AD%90%20STAR)](https://github.com/lucky95270/seatalk_alert) [![update](https://img.shields.io/github/last-commit/lucky95270/seatalk_alert?style=flat-square&color=E83E8C&label=%E6%9B%B4%E6%96%B0)](https://github.com/lucky95270/seatalk_alert)
-- [**k8s-multipass-ansible**](https://github.com/lucky95270/k8s-multipass-ansible) &nbsp; [![stars](https://img.shields.io/github/stars/lucky95270/k8s-multipass-ansible?style=for-the-badge&color=8A2BE2&label=%E2%AD%90%20STAR)](https://github.com/lucky95270/k8s-multipass-ansible) [![update](https://img.shields.io/github/last-commit/lucky95270/k8s-multipass-ansible?style=flat-square&color=E83E8C&label=%E6%9B%B4%E6%96%B0)](https://github.com/lucky95270/k8s-multipass-ansible)
+- [**skill-hub**](https://github.com/lucky95270/skill-hub) `JavaScript`
+- [**git-switcher**](https://github.com/lucky95270/git-switcher)
+- [**k8s-installs**](https://github.com/lucky95270/k8s-installs)
+- [**seatalk_alert**](https://github.com/lucky95270/seatalk_alert)
+- [**k8s-multipass-ansible**](https://github.com/lucky95270/k8s-multipass-ansible)
 <!-- repos:end -->
 
 ## ✍️ 最近写作

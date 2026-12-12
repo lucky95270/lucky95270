@@ -7,6 +7,10 @@ on:
   schedule:
     - cron: '0 3 * * *'
 
+concurrency:
+  group: showcase-sync
+  cancel-in-progress: false
+
 permissions:
   contents: write
   issues: write
@@ -37,5 +41,6 @@ jobs:
             echo "no changes"
           else
             git commit -m "chore: 同步主页展示的仓库选择"
+            git pull --rebase origin main
             git push
           fi

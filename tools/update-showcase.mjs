@@ -76,17 +76,10 @@ function parseChecked (body) {
   return names
 }
 
-function canonicalBody (repos, checked) {
-  const lines = repos
-    .sort((a, b) => new Date(b.pushed_at) - new Date(a.pushed_at))
-    .map((r) => `- [${checked.has(r.name) ? 'x' : ' '}] ${r.name}`)
-  return `${TITLE}
-
-勾选你要在 [主页](https://github.com/${USER}) 展示的仓库，保存后约 1 分钟自动更新。
-未勾选的仓库不会出现在主页的「我的仓库」里，但仍会列在 [SHOWCASE.md](../blob/main/SHOWCASE.md) 候选清单中。
-
-${lines.join('\n')}
-`
+function appendedBody (body, missing) {
+  const add = missing.map((name) => `- [ ] ${name}`)
+  if (!add.length) return body
+  return `${String(body).replace(/\s+$/, '')}\n${add.join('\n')}\n`
 }
 
 function reposBlock (repos) {
@@ -94,9 +87,7 @@ function reposBlock (repos) {
   const lines = repos.map((r) => {
     const name = `[**${r.name}**](${r.html_url})`
     const lang = r.language ? ` \`${r.language}\`` : ''
-    const stars = `[![stars](https://img.shields.io/github/stars/${r.full_name}?style=for-the-badge&color=8A2BE2&label=%E2%AD%90%20STAR)](${r.html_url})`
-    const commit = `[![update](https://img.shields.io/github/last-commit/${r.full_name}?style=flat-square&color=E83E8C&label=%E6%9B%B4%E6%96%B0)](${r.html_url})`
-    return `- ${name}${lang} &nbsp; ${stars} ${commit}`
+    return `- ${name}${lang}`
   })
   return `${REPOS_START}
 ${lines.join('\n')}
@@ -113,15 +104,15 @@ function showcaseMarkdown (repos, checked) {
   const rows = sorted.map((r) => {
     const tick = checked.has(r.name) ? '✅' : '⬜'
     const lang = r.language || '—'
-    return `| ${tick} | [${r.name}](${r.html_url}) | ${lang} | ${r.stargazers_count} | ${date(r.pushed_at)} |`
+    return `| ${tick} | [${r.name}](${r.html_url}) | ${lang} |`
   })
   return `# 主页展示候选仓库
 
 > 勾选操作在 Issue「${TITLE}」里完成，本文件是候选清单的镜像。
 > 当前展示 **${checked.size}** 个 / 共 ${repos.length} 个候选。
 
-| 状态 | 仓库 | 语言 | ⭐ | 最近更新 |
-|---:|---|---|---:|---|
+| 状态 | 仓库 | 语言 |
+|---:|---|---|
 ${rows.join('\n')}
 `
 }
@@ -131,15 +122,24 @@ async function main () {
   let issue = await findIssue()
   const checked = issue ? parseChecked(issue.body) : new Set()
 
-  const body = canonicalBody(repos, checked)
   if (!issue) {
+    const body = `${TITLE}
+
+勾选你要在 [主页](https://github.com/${USER}) 展示的仓库，保存后约 1 分钟自动更新。
+未勾选的仓库不会出现在主页的「我的仓库」里，但仍会列在 [SHOWCASE.md](../blob/main/SHOWCASE.md) 候选清单中。
+
+${repos.sort((a, b) => new Date(b.pushed_at) - new Date(a.pushed_at)).map((r) => `- [ ] ${r.name}`).join('\n')}
+`
     issue = await createIssue(body)
   } else {
-    // 只有候选仓库集合变化时才重写 Issue（避免覆盖用户刚勾选的状态）
+    // 只追加新出现的候选仓库，绝不改动已有勾选/顺序
     const issueNames = new Set([...String(issue.body || '').matchAll(/^- \[[ xX]\]\s+(\S.*?)\s*$/gm)].map((m) => m[1].trim()))
-    const repoNames = new Set(repos.map((r) => r.name))
-    const sameSet = issueNames.size === repoNames.size && [...repoNames].every((n) => issueNames.has(n))
-    if (!sameSet) await updateIssue(issue.number, body)
+    const missing = repos.map((r) => r.name).filter((n) => !issueNames.has(n))
+    if (missing.length) {
+      const next = appendedBody(issue.body, missing)
+      await updateIssue(issue.number, next)
+      issue.body = next
+    }
   }
 
   const selected = repos
