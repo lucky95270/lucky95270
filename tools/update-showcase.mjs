@@ -134,8 +134,12 @@ async function main () {
   const body = canonicalBody(repos, checked)
   if (!issue) {
     issue = await createIssue(body)
-  } else if (issue.body !== body) {
-    await updateIssue(issue.number, body)
+  } else {
+    // 只有候选仓库集合变化时才重写 Issue（避免覆盖用户刚勾选的状态）
+    const issueNames = new Set([...String(issue.body || '').matchAll(/^- \[[ xX]\]\s+(\S.*?)\s*$/gm)].map((m) => m[1].trim()))
+    const repoNames = new Set(repos.map((r) => r.name))
+    const sameSet = issueNames.size === repoNames.size && [...repoNames].every((n) => issueNames.has(n))
+    if (!sameSet) await updateIssue(issue.number, body)
   }
 
   const selected = repos
