@@ -54,12 +54,12 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=lucky95270&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github&include_all_commits=true">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=lucky95270&show_icons=true&hide_border=true&theme=radical&rank_icon=github&include_all_commits=true">
   <img src="https://github-readme-stats.vercel.app/api?username=lucky95270&show_icons=true&hide_border=true&theme=buefy&rank_icon=github&include_all_commits=true" alt="GitHub stats">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=lucky95270&theme=tokyonight&hide_border=true">
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=lucky95270&theme=radical&hide_border=true">
   <img src="https://streak-stats.demolab.com?user=lucky95270&theme=default&hide_border=true" alt="Streak">
 </picture>
 
