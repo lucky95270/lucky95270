@@ -94,7 +94,7 @@ function reposBlock (repos) {
   const lines = repos.map((r) => {
     const name = `[**${r.name}**](${r.html_url})`
     const lang = r.language ? ` \`${r.language}\`` : ''
-    const stars = `[![stars](https://img.shields.io/github/stars/${r.full_name}?style=social)](${r.html_url})`
+    const stars = `[![stars](https://img.shields.io/github/stars/${r.full_name}?style=for-the-badge&color=8A2BE2&label=%E2%AD%90%20STAR)](${r.html_url})`
     const commit = `[![update](https://img.shields.io/github/last-commit/${r.full_name}?style=flat-square&color=E83E8C&label=%E6%9B%B4%E6%96%B0)](${r.html_url})`
     return `- ${name}${lang} &nbsp; ${stars} ${commit}`
   })
