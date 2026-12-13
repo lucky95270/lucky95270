@@ -61,9 +61,12 @@ https://lucky95270.github.io
 <!-- blog:start -->
 | 博客地址 | 作品类型 | 主题 |
 |---|---|---|
-| [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%8D%9A%E5%AE%A2%E5%9C%B0%E5%9D%80-8A2BE2?style=flat-square)](https://lucky95270.github.io) | AI 智能体 · 交互设计 | [一句话接口：把意图变成动作](https://lucky95270.github.io/2026/12/12/one-sentence-interface/) |
-| [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%8D%9A%E5%AE%A2%E5%9C%B0%E5%9D%80-8A2BE2?style=flat-square)](https://lucky95270.github.io) | AI 智能体 · 智能体实践 | [让 AI 学会操作真实设备](https://lucky95270.github.io/2026/12/12/agents-on-real-devices/) |
-| [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%8D%9A%E5%AE%A2%E5%9C%B0%E5%9D%80-8A2BE2?style=flat-square)](https://lucky95270.github.io) | 安全边界 · AI 智能体 | [安全边界：AI 帮你点外卖，但不替你付款](https://lucky95270.github.io/2026/12/12/safety-boundaries/) |
+| [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%8D%9A%E5%AE%A2%E5%9C%B0%E5%9D%80-8A2BE2?style=flat-square)](https://lucky95270.github.io) | AI 智能体 · 交互设计 · AI 智能体 · 交互设计 | [一句话接口：把意图变成动作](https://lucky95270.github.io/2026/12/12/one-sentence-interface/) |
+| [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%8D%9A%E5%AE%A2%E5%9C%B0%E5%9D%80-8A2BE2?style=flat-square)](https://lucky95270.github.io) | AI 智能体 · 智能体实践 · AI 智能体 · 智能体实践 | [让 AI 学会操作真实设备](https://lucky95270.github.io/2026/12/12/agents-on-real-devices/) |
+| [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%8D%9A%E5%AE%A2%E5%9C%B0%E5%9D%80-8A2BE2?style=flat-square)](https://lucky95270.github.io) | 安全边界 · 安全边界 · AI 智能体 | [安全边界：AI 帮你点外卖，但不替你付款](https://lucky95270.github.io/2026/12/12/safety-boundaries/) |
+| [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%8D%9A%E5%AE%A2%E5%9C%B0%E5%9D%80-8A2BE2?style=flat-square)](https://lucky95270.github.io) | `notes` | [Studio 样式测试](https://lucky95270.github.io/2026/12/13/style-test/) |
+| [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%8D%9A%E5%AE%A2%E5%9C%B0%E5%9D%80-8A2BE2?style=flat-square)](https://lucky95270.github.io) | `skill` · `介绍` · `skill` · `介绍` | [skill 介绍](https://lucky95270.github.io/2026/12/12/skill-%E4%BB%8B%E7%BB%8D/) |
+| [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%8D%9A%E5%AE%A2%E5%9C%B0%E5%9D%80-8A2BE2?style=flat-square)](https://lucky95270.github.io) | `notes` | [测试图片上传，并展示图片而不是链接](https://lucky95270.github.io/2026/12/12/%E6%B5%8B%E8%AF%95%E5%9B%BE%E7%89%87%E4%B8%8A%E4%BC%A0%E5%B9%B6%E5%B1%95%E7%A4%BA%E5%9B%BE%E7%89%87%E8%80%8C%E4%B8%8D%E6%98%AF%E9%93%BE%E6%8E%A5/) |
 <!-- blog:end -->
 
 
