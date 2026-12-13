@@ -6,8 +6,8 @@
 | 状态 | 仓库 | 语言 |
 |---:|---|---|
 | ✅ | [skill-hub](https://github.com/lucky95270/skill-hub) | JavaScript |
+| ⬜ | [lucky95270.github.io](https://github.com/lucky95270/lucky95270.github.io) | JavaScript |
 | ⬜ | [lucky95270](https://github.com/lucky95270/lucky95270) | JavaScript |
-| ⬜ | [lucky95270.github.io](https://github.com/lucky95270/lucky95270.github.io) | CSS |
 | ⬜ | [git-switcher](https://github.com/lucky95270/git-switcher) | — |
 | ⬜ | [Ubuntu-20.04.6-ansible-install-k8s-kubeadm-containerd-on-line-deploy](https://github.com/lucky95270/Ubuntu-20.04.6-ansible-install-k8s-kubeadm-containerd-on-line-deploy) | Jinja |
 | ⬜ | [k8s-installs](https://github.com/lucky95270/k8s-installs) | — |
