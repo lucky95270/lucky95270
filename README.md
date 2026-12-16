@@ -48,7 +48,9 @@
 <sub>在 [展示清单 Issue](<!-- issue-link:start -->https://github.com/lucky95270/lucky95270/issues/1<!-- issue-link:end -->) 里勾选要展示的项目；全部候选见 [SHOWCASE.md](SHOWCASE.md)。点仓库名进入项目。</sub>
 
 <!-- repos:start -->
-- [**skill-hub**](https://github.com/lucky95270/skill-hub) `JavaScript`
+
+_还没有勾选项目，去 [展示清单 Issue](https://github.com/lucky95270/lucky95270/issues) 里勾选。_
+
 <!-- repos:end -->
 
 
