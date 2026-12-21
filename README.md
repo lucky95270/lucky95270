@@ -67,6 +67,7 @@ https://lucky95270.github.io
 <!-- blog:start -->
 | 博客地址 | 作品类型 | 主题 |
 |---|---|---|
+| [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%8D%9A%E5%AE%A2%E5%9C%B0%E5%9D%80-8A2BE2?style=flat-square)](https://lucky95270.github.io) | `测试` · `功能测试` | [博客编写功能测试-20261221-001](https://lucky95270.github.io/2026/12/21/%E5%8D%9A%E5%AE%A2%E7%BC%96%E5%86%99%E5%8A%9F%E8%83%BD%E6%B5%8B%E8%AF%95-20261221-001/) |
 | [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%8D%9A%E5%AE%A2%E5%9C%B0%E5%9D%80-8A2BE2?style=flat-square)](https://lucky95270.github.io) | `notes` | [测试](https://lucky95270.github.io/2026/12/13/%E6%B5%8B%E8%AF%95/) |
 | [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%8D%9A%E5%AE%A2%E5%9C%B0%E5%9D%80-8A2BE2?style=flat-square)](https://lucky95270.github.io) | `科技史` · `前沿` · `量子计算` · `量子比特` · `叠加态` · `纠错` · `未来计算` | [量子计算发展与前景：在概率的世界里重新计算](https://lucky95270.github.io/2026/12/13/quantum-computing-evolution/) |
 | [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%8D%9A%E5%AE%A2%E5%9C%B0%E5%9D%80-8A2BE2?style=flat-square)](https://lucky95270.github.io) | `科技史` · `交互` · `人机交互` · `GUI` · `VR` · `AR` · `多模态` | [人机交互与虚拟现实发展前景：人类如何与机器对话](https://lucky95270.github.io/2026/12/13/hci-vr-evolution/) |
@@ -86,7 +87,6 @@ https://lucky95270.github.io
 | [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%8D%9A%E5%AE%A2%E5%9C%B0%E5%9D%80-8A2BE2?style=flat-square)](https://lucky95270.github.io) | `科技史` · `半导体` · `芯片制造` · `光刻` · `EUV` · `先进封装` · `半导体` | [芯片制造发展与前景：在头发丝上建造一座城](https://lucky95270.github.io/2026/12/13/chip-manufacturing-evolution/) |
 | [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%8D%9A%E5%AE%A2%E5%9C%B0%E5%9D%80-8A2BE2?style=flat-square)](https://lucky95270.github.io) | `科技史` · `存储` · `存储` · `硬盘` · `SSD` · `磁带` · `云存储` | [存储发展与前景：从纸带到云端的漫长记忆](https://lucky95270.github.io/2026/12/13/storage-evolution/) |
 | [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%8D%9A%E5%AE%A2%E5%9C%B0%E5%9D%80-8A2BE2?style=flat-square)](https://lucky95270.github.io) | `科技史` · `计算` · `GPU` · `并行计算` · `CUDA` · `图形学` · `AI 硬件` | [GPU 发展与前景：为像素而生，为智能而变](https://lucky95270.github.io/2026/12/13/gpu-evolution/) |
-| [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%8D%9A%E5%AE%A2%E5%9C%B0%E5%9D%80-8A2BE2?style=flat-square)](https://lucky95270.github.io) | `科技史` · `存储` · `内存` · `DRAM` · `NAND` · `HBM` · `存储史` | [内存与闪存发展与前景：记忆如何被装进电场](https://lucky95270.github.io/2026/12/13/memory-flash-evolution/) |
 <!-- blog:end -->
 
 
