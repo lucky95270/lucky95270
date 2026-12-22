@@ -67,6 +67,9 @@ https://lucky95270.github.io
 <!-- blog:start -->
 | 博客地址 | 作品类型 | 主题 |
 |---|---|---|
+| [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%8D%9A%E5%AE%A2%E5%9C%B0%E5%9D%80-8A2BE2?style=flat-square)](https://lucky95270.github.io) | `AI作品` · `数字孪生` · `3D` · `数字孪生` · `交互作品` · `WebGL` · `航天` | [深空轨道空间站 · 实时数字孪生](https://lucky95270.github.io/2026/12/22/deep-space-station-digital-twin/) |
+| [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%8D%9A%E5%AE%A2%E5%9C%B0%E5%9D%80-8A2BE2?style=flat-square)](https://lucky95270.github.io) | `AI作品` · `数字孪生` · `3D` · `数字孪生` · `交互作品` · `WebGL` · `智能制造` | [星港智能制造车间 · 实时数字孪生](https://lucky95270.github.io/2026/12/22/xinggang-smart-factory-digital-twin/) |
+| [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%8D%9A%E5%AE%A2%E5%9C%B0%E5%9D%80-8A2BE2?style=flat-square)](https://lucky95270.github.io) | `notes` | [测试](https://lucky95270.github.io/2026/12/22/%E6%B5%8B%E8%AF%95/) |
 | [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%8D%9A%E5%AE%A2%E5%9C%B0%E5%9D%80-8A2BE2?style=flat-square)](https://lucky95270.github.io) | `测试` · `功能测试` | [博客编写功能测试-20261221-001](https://lucky95270.github.io/2026/12/21/%E5%8D%9A%E5%AE%A2%E7%BC%96%E5%86%99%E5%8A%9F%E8%83%BD%E6%B5%8B%E8%AF%95-20261221-001/) |
 | [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%8D%9A%E5%AE%A2%E5%9C%B0%E5%9D%80-8A2BE2?style=flat-square)](https://lucky95270.github.io) | `notes` | [测试](https://lucky95270.github.io/2026/12/13/%E6%B5%8B%E8%AF%95/) |
 | [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%8D%9A%E5%AE%A2%E5%9C%B0%E5%9D%80-8A2BE2?style=flat-square)](https://lucky95270.github.io) | `科技史` · `前沿` · `量子计算` · `量子比特` · `叠加态` · `纠错` · `未来计算` | [量子计算发展与前景：在概率的世界里重新计算](https://lucky95270.github.io/2026/12/13/quantum-computing-evolution/) |
@@ -84,9 +87,6 @@ https://lucky95270.github.io
 | [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%8D%9A%E5%AE%A2%E5%9C%B0%E5%9D%80-8A2BE2?style=flat-square)](https://lucky95270.github.io) | `科技史` · `软件` · `编程语言` · `编译器` · `C` · `Python` · `Rust` | [编程语言发展与前景：人类如何向机器表达意图](https://lucky95270.github.io/2026/12/13/programming-language-evolution/) |
 | [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%8D%9A%E5%AE%A2%E5%9C%B0%E5%9D%80-8A2BE2?style=flat-square)](https://lucky95270.github.io) | `科技史` · `软件` · `操作系统` · `Unix` · `Linux` · `Windows` · `系统软件` | [操作系统发展与前景：替人类看管整台机器](https://lucky95270.github.io/2026/12/13/operating-system-evolution/) |
 | [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%8D%9A%E5%AE%A2%E5%9C%B0%E5%9D%80-8A2BE2?style=flat-square)](https://lucky95270.github.io) | `科技史` · `人工智能` · AI 智能体 · `大模型` · `神经网络` · `Transformer` · `认知` | [AI 产生思考的原理：它真的在想吗](https://lucky95270.github.io/2026/12/13/ai-thinking-principle/) |
-| [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%8D%9A%E5%AE%A2%E5%9C%B0%E5%9D%80-8A2BE2?style=flat-square)](https://lucky95270.github.io) | `科技史` · `半导体` · `芯片制造` · `光刻` · `EUV` · `先进封装` · `半导体` | [芯片制造发展与前景：在头发丝上建造一座城](https://lucky95270.github.io/2026/12/13/chip-manufacturing-evolution/) |
-| [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%8D%9A%E5%AE%A2%E5%9C%B0%E5%9D%80-8A2BE2?style=flat-square)](https://lucky95270.github.io) | `科技史` · `存储` · `存储` · `硬盘` · `SSD` · `磁带` · `云存储` | [存储发展与前景：从纸带到云端的漫长记忆](https://lucky95270.github.io/2026/12/13/storage-evolution/) |
-| [![博客地址](https://img.shields.io/badge/%F0%9F%8C%90-%E5%8D%9A%E5%AE%A2%E5%9C%B0%E5%9D%80-8A2BE2?style=flat-square)](https://lucky95270.github.io) | `科技史` · `计算` · `GPU` · `并行计算` · `CUDA` · `图形学` · `AI 硬件` | [GPU 发展与前景：为像素而生，为智能而变](https://lucky95270.github.io/2026/12/13/gpu-evolution/) |
 <!-- blog:end -->
 
 
