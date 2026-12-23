@@ -5,8 +5,8 @@
 
 | 状态 | 仓库 | 语言 |
 |---:|---|---|
-| ⬜ | [lucky95270.github.io](https://github.com/lucky95270/lucky95270.github.io) | JavaScript |
 | ⬜ | [lucky95270](https://github.com/lucky95270/lucky95270) | JavaScript |
+| ⬜ | [lucky95270.github.io](https://github.com/lucky95270/lucky95270.github.io) | JavaScript |
 | ⬜ | [skill-hub](https://github.com/lucky95270/skill-hub) | JavaScript |
 | ⬜ | [chip-factory-3d](https://github.com/lucky95270/chip-factory-3d) | — |
 | ⬜ | [git-switcher](https://github.com/lucky95270/git-switcher) | — |
